@@ -1,0 +1,268 @@
+{
+  "corridors": {
+    "guwahati_imphal": {
+      "id": "guwahati_imphal",
+      "origin": "Guwahati",
+      "destination": "Imphal",
+      "primary": {
+        "name": "NH-27 / NH-2 via Dimapur & Kohima",
+        "distance_km": 487,
+        "base_duration_hrs": 14.5,
+        "base_cost_inr": 8500,
+        "terrain": "Hilly / Mountainous Pass",
+        "high_risk_segments": [
+          {"name": "Kohima - Mao Pass (Landslide Zone)", "start_idx": 3, "end_idx": 5, "landslide_base_prob": 0.65, "slope_deg": 38}
+        ],
+        "waypoints": [
+          {"name": "Guwahati (GS Road)", "lat": 26.1445, "lng": 91.7362, "elevation": 55},
+          {"name": "Nagaon Bypass", "lat": 26.3452, "lng": 92.6835, "elevation": 63},
+          {"name": "Dimapur Checkpost", "lat": 25.9068, "lng": 93.7271, "elevation": 145},
+          {"name": "Kohima Ridge", "lat": 25.6751, "lng": 94.1086, "elevation": 1444},
+          {"name": "Mao Border Checkpoint", "lat": 25.5012, "lng": 94.1350, "elevation": 1520},
+          {"name": "Senapati Town", "lat": 25.2688, "lng": 94.0150, "elevation": 1050},
+          {"name": "Kangpokpi", "lat": 24.9810, "lng": 93.9720, "elevation": 900},
+          {"name": "Imphal East Hub", "lat": 24.8170, "lng": 93.9368, "elevation": 786}
+        ],
+        "polyline": [
+          [26.1445, 91.7362], [26.2100, 92.0500], [26.3452, 92.6835], [26.1500, 93.2000],
+          [25.9068, 93.7271], [25.7800, 94.0200], [25.6751, 94.1086], [25.5012, 94.1350],
+          [25.2688, 94.0150], [24.9810, 93.9720], [24.8170, 93.9368]
+        ]
+      },
+      "alternate_1": {
+        "name": "NH-27 / NH-37 via Silchar & Jiribam Bypass",
+        "distance_km": 525,
+        "base_duration_hrs": 16.2,
+        "base_cost_inr": 9200,
+        "terrain": "Lowland & River Valley",
+        "high_risk_segments": [
+          {"name": "Jiribam River Basin (Flood Zone)", "start_idx": 2, "end_idx": 4, "flood_base_prob": 0.40, "slope_deg": 12}
+        ],
+        "waypoints": [
+          {"name": "Guwahati (GS Road)", "lat": 26.1445, "lng": 91.7362, "elevation": 55},
+          {"name": "Lumding Valley", "lat": 25.7520, "lng": 93.1700, "elevation": 140},
+          {"name": "Silchar Logistics Hub", "lat": 24.8333, "lng": 92.7789, "elevation": 35},
+          {"name": "Jiribam Border Gate", "lat": 24.8010, "lng": 93.1189, "elevation": 45},
+          {"name": "Noney Bridge Segment", "lat": 24.7300, "lng": 93.5800, "elevation": 420},
+          {"name": "Imphal East Hub", "lat": 24.8170, "lng": 93.9368, "elevation": 786}
+        ],
+        "polyline": [
+          [26.1445, 91.7362], [26.0500, 92.4500], [25.7520, 93.1700], [24.8333, 92.7789],
+          [24.8010, 93.1189], [24.7500, 93.3500], [24.7300, 93.5800], [24.8170, 93.9368]
+        ]
+      },
+      "alternate_2": {
+        "name": "State Highway 14 via Haflong & Tamenglong",
+        "distance_km": 560,
+        "base_duration_hrs": 17.8,
+        "base_cost_inr": 10100,
+        "terrain": "Deep Hill Corridor",
+        "high_risk_segments": [],
+        "waypoints": [
+          {"name": "Guwahati", "lat": 26.1445, "lng": 91.7362, "elevation": 55},
+          {"name": "Haflong Hill Station", "lat": 25.1667, "lng": 93.0167, "elevation": 960},
+          {"name": "Tamenglong Pass", "lat": 24.9833, "lng": 93.5000, "elevation": 1200},
+          {"name": "Imphal East Hub", "lat": 24.8170, "lng": 93.9368, "elevation": 786}
+        ],
+        "polyline": [
+          [26.1445, 91.7362], [25.7000, 92.5000], [25.1667, 93.0167], [24.9833, 93.5000], [24.8170, 93.9368]
+        ]
+      }
+    },
+    "guwahati_shillong": {
+      "id": "guwahati_shillong",
+      "origin": "Guwahati",
+      "destination": "Shillong",
+      "primary": {
+        "name": "NH-6 Four-Lane Expressway",
+        "distance_km": 98,
+        "base_duration_hrs": 2.8,
+        "base_cost_inr": 1800,
+        "terrain": "Gentle Gradient Hill Expressway",
+        "high_risk_segments": [
+          {"name": "Umiam Lake Curves (Fog & Rain Zone)", "start_idx": 2, "end_idx": 3, "landslide_base_prob": 0.20, "slope_deg": 22}
+        ],
+        "waypoints": [
+          {"name": "Guwahati Khanapara", "lat": 26.1189, "lng": 91.8217, "elevation": 70},
+          {"name": "Jorabat Checkpoint", "lat": 26.1050, "lng": 91.8480, "elevation": 110},
+          {"name": "Nongpoh Halt", "lat": 25.9015, "lng": 91.8806, "elevation": 485},
+          {"name": "Umiam Lake Viewpoint", "lat": 25.6567, "lng": 91.8953, "elevation": 1020},
+          {"name": "Shillong Police Bazar", "lat": 25.5788, "lng": 91.8933, "elevation": 1525}
+        ],
+        "polyline": [
+          [26.1189, 91.8217], [26.1050, 91.8480], [25.9015, 91.8806], [25.6567, 91.8953], [25.5788, 91.8933]
+        ]
+      },
+      "alternate_1": {
+        "name": "State Highway via Rani & Umsning Bypass",
+        "distance_km": 115,
+        "base_duration_hrs": 3.6,
+        "base_cost_inr": 2300,
+        "terrain": "Rural Hill Road",
+        "high_risk_segments": [],
+        "waypoints": [
+          {"name": "Guwahati Airport Road", "lat": 26.1000, "lng": 91.5800, "elevation": 50},
+          {"name": "Rani Reserve Forest Gate", "lat": 25.9600, "lng": 91.6400, "elevation": 210},
+          {"name": "Umsning Bypass", "lat": 25.7500, "lng": 91.8900, "elevation": 890},
+          {"name": "Shillong Police Bazar", "lat": 25.5788, "lng": 91.8933, "elevation": 1525}
+        ],
+        "polyline": [
+          [26.1189, 91.8217], [26.1000, 91.5800], [25.9600, 91.6400], [25.7500, 91.8900], [25.5788, 91.8933]
+        ]
+      }
+    },
+    "guwahati_agartala": {
+      "id": "guwahati_agartala",
+      "origin": "Guwahati",
+      "destination": "Agartala",
+      "primary": {
+        "name": "NH-8 via Shillong & Jowai & Badarpur",
+        "distance_km": 555,
+        "base_duration_hrs": 17.5,
+        "base_cost_inr": 11500,
+        "terrain": "Hilly Ridge & Border Plain",
+        "high_risk_segments": [
+          {"name": "Jowai - Sonapur Tunnel Segment (Landslide Prone)", "start_idx": 2, "end_idx": 4, "landslide_base_prob": 0.58, "slope_deg": 32}
+        ],
+        "waypoints": [
+          {"name": "Guwahati Khanapara", "lat": 26.1189, "lng": 91.8217, "elevation": 70},
+          {"name": "Shillong Bypass", "lat": 25.6100, "lng": 91.9500, "elevation": 1400},
+          {"name": "Jowai Hub", "lat": 25.4468, "lng": 92.2033, "elevation": 1380},
+          {"name": "Sonapur Tunnel", "lat": 25.1100, "lng": 92.3600, "elevation": 450},
+          {"name": "Badarpur Junction", "lat": 24.9000, "lng": 92.5900, "elevation": 30},
+          {"name": "Churaibari Border Gate", "lat": 24.4300, "lng": 92.2400, "elevation": 50},
+          {"name": "Dharmanagar", "lat": 24.3667, "lng": 92.1667, "elevation": 42},
+          {"name": "Agartala Central Hub", "lat": 23.8315, "lng": 91.2868, "elevation": 18}
+        ],
+        "polyline": [
+          [26.1189, 91.8217], [25.6100, 91.9500], [25.4468, 92.2033], [25.1100, 92.3600],
+          [24.9000, 92.5900], [24.4300, 92.2400], [24.3667, 92.1667], [23.8315, 91.2868]
+        ]
+      },
+      "alternate_1": {
+        "name": "NH-27 / NH-8 via Silchar Valley Expressway",
+        "distance_km": 590,
+        "base_duration_hrs": 18.8,
+        "base_cost_inr": 12200,
+        "terrain": "Lowland Plains Corridor",
+        "high_risk_segments": [],
+        "waypoints": [
+          {"name": "Guwahati Khanapara", "lat": 26.1189, "lng": 91.8217, "elevation": 70},
+          {"name": "Silchar Logistics Hub", "lat": 24.8333, "lng": 92.7789, "elevation": 35},
+          {"name": "Karimganj Border Crossing", "lat": 24.8667, "lng": 92.3500, "elevation": 28},
+          {"name": "Agartala Central Hub", "lat": 23.8315, "lng": 91.2868, "elevation": 18}
+        ],
+        "polyline": [
+          [26.1189, 91.8217], [25.5000, 92.8000], [24.8333, 92.7789], [24.8667, 92.3500], [23.8315, 91.2868]
+        ]
+      }
+    },
+    "silchar_aizawl": {
+      "id": "silchar_aizawl",
+      "origin": "Silchar",
+      "destination": "Aizawl",
+      "primary": {
+        "name": "NH-306 / NH-6 Corridor",
+        "distance_km": 172,
+        "base_duration_hrs": 6.2,
+        "base_cost_inr": 4200,
+        "terrain": "Steep Hill Climb & Ridge Road",
+        "high_risk_segments": [
+          {"name": "Vairengte Hill Slopes", "start_idx": 1, "end_idx": 2, "landslide_base_prob": 0.50, "slope_deg": 35}
+        ],
+        "waypoints": [
+          {"name": "Silchar Logistics Hub", "lat": 24.8333, "lng": 92.7789, "elevation": 35},
+          {"name": "Lailapur Gate", "lat": 24.5800, "lng": 92.7600, "elevation": 60},
+          {"name": "Vairengte Mizoram Entry", "lat": 24.5028, "lng": 92.7601, "elevation": 280},
+          {"name": "Kolasib Town", "lat": 24.2255, "lng": 92.6784, "elevation": 630},
+          {"name": "Sairang Valley", "lat": 23.7800, "lng": 92.6600, "elevation": 210},
+          {"name": "Aizawl Zarkawt", "lat": 23.7271, "lng": 92.7176, "elevation": 1132}
+        ],
+        "polyline": [
+          [24.8333, 92.7789], [24.5800, 92.7600], [24.5028, 92.7601], [24.2255, 92.6784], [23.7800, 92.6600], [23.7271, 92.7176]
+        ]
+      },
+      "alternate_1": {
+        "name": "State Highway 3 via Mamit Bypass",
+        "distance_km": 198,
+        "base_duration_hrs": 7.5,
+        "base_cost_inr": 4900,
+        "terrain": "Forest Ridge Road",
+        "high_risk_segments": [],
+        "waypoints": [
+          {"name": "Silchar Logistics Hub", "lat": 24.8333, "lng": 92.7789, "elevation": 35},
+          {"name": "Mamit Junction", "lat": 23.9300, "lng": 92.4900, "elevation": 780},
+          {"name": "Aizawl Zarkawt", "lat": 23.7271, "lng": 92.7176, "elevation": 1132}
+        ],
+        "polyline": [
+          [24.8333, 92.7789], [24.2000, 92.4000], [23.9300, 92.4900], [23.7271, 92.7176]
+        ]
+      }
+    },
+    "guwahati_itanagar": {
+      "id": "guwahati_itanagar",
+      "origin": "Guwahati",
+      "destination": "Itanagar",
+      "primary": {
+        "name": "NH-15 / NH-415 Highway",
+        "distance_km": 328,
+        "base_duration_hrs": 8.0,
+        "base_cost_inr": 6400,
+        "terrain": "Brahmaputra Valley to Foothills",
+        "high_risk_segments": [
+          {"name": "Kalia Bhomora Bridge Approach (Monsoon Overflow)", "start_idx": 1, "end_idx": 2, "flood_base_prob": 0.45, "slope_deg": 8}
+        ],
+        "waypoints": [
+          {"name": "Guwahati Khanapara", "lat": 26.1189, "lng": 91.8217, "elevation": 70},
+          {"name": "Tezpur Kalia Bhomora Bridge", "lat": 26.6528, "lng": 92.7926, "elevation": 52},
+          {"name": "Biswanath Chariali", "lat": 26.9500, "lng": 93.1500, "elevation": 86},
+          {"name": "Banderdewa Gate", "lat": 27.0863, "lng": 93.8184, "elevation": 120},
+          {"name": "Itanagar Bank Tinali", "lat": 27.0844, "lng": 93.6053, "elevation": 440}
+        ],
+        "polyline": [
+          [26.1189, 91.8217], [26.6528, 92.7926], [26.9500, 93.1500], [27.0863, 93.8184], [27.0844, 93.6053]
+        ]
+      },
+      "alternate_1": {
+        "name": "NH-27 / NH-52 via Mangaldoi & Holongi Gate",
+        "distance_km": 345,
+        "base_duration_hrs": 8.9,
+        "base_cost_inr": 6900,
+        "terrain": "North Bank Plain",
+        "high_risk_segments": [],
+        "waypoints": [
+          {"name": "Guwahati Jalukbari", "lat": 26.1500, "lng": 91.6800, "elevation": 55},
+          {"name": "Mangaldoi Town", "lat": 26.4300, "lng": 92.0300, "elevation": 48},
+          {"name": "Holongi Airport Road", "lat": 26.9800, "lng": 93.6400, "elevation": 210},
+          {"name": "Itanagar Bank Tinali", "lat": 27.0844, "lng": 93.6053, "elevation": 440}
+        ],
+        "polyline": [
+          [26.1189, 91.8217], [26.1500, 91.6800], [26.4300, 92.0300], [26.9800, 93.6400], [27.0844, 93.6053]
+        ]
+      }
+    }
+  },
+  "landmarks": {
+    "fuel_stations": [
+      {"id": "fs-1", "name": "IndianOil Auto Care Dimapur", "lat": 25.9100, "lng": 93.7350, "fuels": ["Diesel", "Petrol", "EV Fast"], "open_247": true},
+      {"id": "fs-2", "name": "BPCL Highway Oasis Nagaon", "lat": 26.3500, "lng": 92.6900, "fuels": ["Diesel", "Petrol", "CNG"], "open_247": true},
+      {"id": "fs-3", "name": "HPCL Hill Stop Kohima", "lat": 25.6700, "lng": 94.1100, "fuels": ["Diesel", "Petrol"], "open_247": false},
+      {"id": "fs-4", "name": "IndianOil Silchar Bypass", "lat": 24.8350, "lng": 92.7850, "fuels": ["Diesel", "Petrol"], "open_247": true},
+      {"id": "fs-5", "name": "HPCL Nongpoh Express", "lat": 25.9050, "lng": 91.8820, "fuels": ["Diesel", "Petrol", "EV Fast"], "open_247": true}
+    ],
+    "hospitals": [
+      {"id": "h-1", "name": "Guwahati Medical College Hospital (GMCH)", "lat": 26.1520, "lng": 91.7780, "phone": "+91-361-2529457", "trauma_unit": true},
+      {"id": "h-2", "name": "Nagaon Civil Hospital", "lat": 26.3480, "lng": 92.6850, "phone": "+91-3672-233400", "trauma_unit": true},
+      {"id": "h-3", "name": "Dimapur District Hospital", "lat": 25.9020, "lng": 93.7210, "phone": "+91-3862-225677", "trauma_unit": true},
+      {"id": "h-4", "name": "Regional Institute of Medical Sciences (RIMS) Imphal", "lat": 24.8190, "lng": 93.9210, "phone": "+91-385-2414625", "trauma_unit": true},
+      {"id": "h-5", "name": "NEIGRIHMS Shillong", "lat": 25.5920, "lng": 91.9380, "phone": "+91-364-2538025", "trauma_unit": true}
+    ],
+    "checkpoints": [
+      {"id": "cp-1", "name": "Jorabat Border Checkpoint (Assam - Meghalaya)", "lat": 26.1050, "lng": 91.8480, "state_line": "Assam / Meghalaya", "permit_type": "Interstate E-Way Bill & Permit"},
+      {"id": "cp-2", "name": "Dimapur Checkpost (Assam - Nagaland)", "lat": 25.9068, "lng": 93.7271, "state_line": "Assam / Nagaland", "permit_type": "Inner Line Permit (ILP) & E-Way Bill"},
+      {"id": "cp-3", "name": "Mao Gate Checkpoint (Nagaland - Manipur)", "lat": 25.5012, "lng": 94.1350, "state_line": "Nagaland / Manipur", "permit_type": "Manipur Highway Pass"},
+      {"id": "cp-4", "name": "Churaibari Gate (Assam - Tripura)", "lat": 24.4300, "lng": 92.2400, "state_line": "Assam / Tripura", "permit_type": "Tripura Commercial Vehicle Permit"},
+      {"id": "cp-5", "name": "Banderdewa Gate (Assam - Arunachal Pradesh)", "lat": 27.0863, "lng": 93.8184, "state_line": "Assam / Arunachal Pradesh", "permit_type": "Arunachal ILP Check"}
+    ]
+  }
+}
